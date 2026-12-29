@@ -20,3 +20,6 @@ Logs your internet speed on a schedule so you can see slow patterns and outages 
 
 ## Limitations
 Measures to Cloudflare's nearest edge, so it can differ from other speed tests. Needs the PC awake (sleep pauses tests). Not code-signed.
+
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
