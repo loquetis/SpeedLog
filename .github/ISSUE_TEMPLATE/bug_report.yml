@@ -1,0 +1,70 @@
+name: Bug report
+description: Report a problem with SpeedLog
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please do not use this form for security issues; see the security policy instead.
+  - type: input
+    id: version
+    attributes:
+      label: SpeedLog version
+      description: The app version, for example 1.0.0. Check the window title, file properties, or README.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: OS / platform
+      description: Where did this happen?
+      options:
+        - Windows 11
+        - Windows 10
+        - Other Windows
+        - Running from source on another OS
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      description: Exact OS version or build if you know it.
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, in order?
+      placeholder: |
+        1. Start SpeedLog
+        2. Click Run now
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste relevant log lines or attach screenshots. On Windows the log is typically `%APPDATA%\SpeedLog\speedlog.log`. Remove public IPs or other private details if you prefer.
+      render: shell
+    validations:
+      required: false
